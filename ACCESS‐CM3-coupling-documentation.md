@@ -1,0 +1,3 @@
+ACCESS-CM3 is a global coupled climate model, comprising the [UM V13.0](https://github.com/ACCESS-NRI/cm3-um) atmosphere, [MOM6](https://github.com/ACCESS-NRI/MOM6/) ocean, and [CICE6](https://github.com/ACCESS-NRI/CICE) sea ice sub-models. Coupling is implemented using the [NUOPC interoperability layer](https://earthsystemmodeling.org/nuopc/) and [CMEPS mediator](https://github.com/ESCOMP/CMEPS). 
+
+This wiki documents ACCESS-CM3's coupling, outlining the fields coupled between each model and any specific processing required.
